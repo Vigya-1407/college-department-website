@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSIT Department - KIET</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="navbar">
+      <div class="logo">KIET <span>CSIT</span></div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#courses">Courses</a>
+        <a href="#labs">Labs</a>
+        <a href="#notices">Notices</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Department Introduction -->
+  <section class="hero" id="about">
+    <h1>Department of Computer Science & Information Technology</h1>
+    <p class="subtitle">KIET Deemed to be University, Ghaziabad</p>
+    <p class="desc">
+      Established in 2018 and NBA-accredited, the CSIT Department equips students with strong programming, software engineering, and industry-ready skills.
+    </p>
+    <div class="stats">
+      <div class="stat-box"><strong>180</strong><br />B.Tech Seats</div>
+      <div class="stat-box"><strong>100+</strong><br />Patents Filed</div>
+      <div class="stat-box"><strong>&#8377;35 LPA</strong><br />Highest Package</div>
+    </div>
+  </section>
+
+  <!-- Faculty Profiles -->
+  <section class="container" id="faculty">
+    <h2>Faculty Profiles</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Dr. Harsh Khatter</h3>
+        <p class="role">Head of Department (HOD)</p>
+        <p>Specialization: AI, Machine Learning & Innovation</p>
+      </div>
+      <div class="card">
+        <h3>Mr. Deep Kumar</h3>
+        <p class="role">Assistant Professor & Program Head</p>
+        <p>Specialization: Software Engineering & Core Computing</p>
+      </div>
+      <div class="card">
+        <h3>Ms. Swasti Singhal</h3>
+        <p class="role">Associate Professor (1st Year Head)</p>
+        <p>Specialization: Programming & Algorithms</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses with Simple Filter -->
+  <section class="container" id="courses">
+    <h2>B.Tech CSIT Courses</h2>
+    <div class="buttons">
+      <button class="btn active" onclick="filterCourses('all', this)">All</button>
+      <button class="btn" onclick="filterCourses('core', this)">Core Subjects</button>
+      <button class="btn" onclick="filterCourses('industry', this)">Industry Tracks</button>
+    </div>
+
+    <div class="grid">
+      <div class="card course core">
+        <h3>Data Structures & Algorithms</h3>
+        <p>Arrays, linked lists, trees, graphs, and problem-solving.</p>
+      </div>
+      <div class="card course core">
+        <h3>Computer Organization & Architecture</h3>
+        <p>Processor design, memory systems, and hardware basics.</p>
+      </div>
+      <div class="card course industry">
+        <h3>Cloud Computing (AWS Academy)</h3>
+        <p>Cloud infrastructure, deployment, and AWS certification prep.</p>
+      </div>
+      <div class="card course industry">
+        <h3>Cyber Security (Wipro CoE)</h3>
+        <p>Network defense, ethical hacking, and security operations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Laboratories -->
+  <section class="container" id="labs">
+    <h2>Department Laboratories</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Lab G401 – COA Lab</h3>
+        <p>Hardware and processor architecture lab supported by VEGA.</p>
+      </div>
+      <div class="card">
+        <h3>Lab G402 – RPA Lab</h3>
+        <p>Robotic Process Automation lab powered by UiPath Academy.</p>
+      </div>
+      <div class="card">
+        <h3>Lab G403 – DSA Lab</h3>
+        <p>Coding workstations for data structures and competitive programming.</p>
+      </div>
+      <div class="card">
+        <h3>Lab G404 – AI & ML Lab</h3>
+        <p>Systems configured for data science and machine learning projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notices -->
+  <section class="container" id="notices">
+    <h2>Department Notices</h2>
+    <div class="notice">
+      <strong>Admissions Open:</strong> Winter session applications are live on the KIET portal.
+    </div>
+    <div class="notice">
+      <strong>VOID Club Meetup:</strong> Weekly cybersecurity workshop this Friday in Block G.
+    </div>
+    <div class="notice">
+      <strong>Internal Practicals:</strong> Mid-semester lab evaluations begin next week.
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="container" id="contact">
+    <h2>Contact Details</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Department Office</h3>
+        <p><strong>Campus:</strong> KIET Deemed to be University, Delhi-NCR, Ghaziabad – 201206</p>
+        <p><strong>Phone:</strong> +91 7949335337</p>
+        <p><strong>Website:</strong> www.kiet.edu</p>
+      </div>
+
+      <form class="card" onsubmit="submitForm(event)">
+        <h3>Quick Inquiry</h3>
+        <input type="text" id="studentName" placeholder="Your Name" required />
+        <input type="email" id="studentEmail" placeholder="Your Email" required />
+        <textarea id="studentMsg" rows="3" placeholder="Your Message" required></textarea>
+        <button type="submit" class="submit-btn">Send Message</button>
+        <p id="statusMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Department of CSIT, KIET Deemed to be University</p>
+  </footer>
+
+  <!-- Link to external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
